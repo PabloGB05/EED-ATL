@@ -24,4 +24,4 @@ Gestionar lugar de la cita
 Gestionar hora
 Programar una posible siguiente cita
 
-![Diagrama](../img..practica4-eed.drawio.png)
+![Diagrama](img/practica4-eed.drawio.png)
